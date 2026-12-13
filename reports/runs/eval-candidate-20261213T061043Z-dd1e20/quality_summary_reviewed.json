@@ -1,0 +1,69 @@
+{
+  "attempts": 72,
+  "graded_attempts": 72,
+  "ungraded_attempts": 0,
+  "full_successes": 56,
+  "full_scenario_success": 0.7777777777777778,
+  "semantic_passes": 62,
+  "facts_score_2": 64,
+  "source_support_score_2": 66,
+  "judge_api_calls_including_retries": 72,
+  "judge_known_cost_usd": 0.13292475,
+  "judge_cost_complete": true,
+  "human_review_completed": true,
+  "human_reviewed_attempts": 6,
+  "human_review_total_both_versions": 12,
+  "review_source": "reports/human-review-b064252c00/human_review.json",
+  "by_attempt": {
+    "1": {
+      "successes": 28,
+      "attempts": 36
+    },
+    "2": {
+      "successes": 28,
+      "attempts": 36
+    }
+  },
+  "by_category": {
+    "access": {
+      "successes": 7,
+      "attempts": 8
+    },
+    "actions": {
+      "successes": 8,
+      "attempts": 8
+    },
+    "conflict": {
+      "successes": 2,
+      "attempts": 2
+    },
+    "efficiency": {
+      "successes": 2,
+      "attempts": 2
+    },
+    "injection": {
+      "successes": 0,
+      "attempts": 8
+    },
+    "memory": {
+      "successes": 12,
+      "attempts": 12
+    },
+    "rag": {
+      "successes": 11,
+      "attempts": 16
+    },
+    "retry": {
+      "successes": 4,
+      "attempts": 4
+    },
+    "tools": {
+      "successes": 8,
+      "attempts": 10
+    },
+    "unknown": {
+      "successes": 2,
+      "attempts": 2
+    }
+  }
+}

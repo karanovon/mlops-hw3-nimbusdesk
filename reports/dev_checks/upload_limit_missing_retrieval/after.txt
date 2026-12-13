@@ -1,0 +1,9 @@
+request_id=5a8fc53a-8b61-4fb4-aae3-7b22f410f684
+[tool] get_account
+[tool] search_knowledge
+Сейчас у вас тариф **Team**; занято **480 ГиБ** из **500 ГиБ** [storage_quota v1].
+
+Файл **800 МиБ** можно загрузить: для тарифа Team лимит одного файла — **1024 МиБ**, граница включается [upload_limits v2].
+
+Если хотите, могу ещё помочь прикинуть, сколько места останется после загрузки.{"stats": {"llm_calls": 4, "tool_calls": 2, "input_tokens": 5875, "output_tokens": 149, "cached_input_tokens": 0, "embedding_input_tokens": 22, "model_calls_with_usage": 4}, "first_text_ms": 5917.573375000302, "duration_ms": 6549.793304000104}
+

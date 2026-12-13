@@ -1,0 +1,49 @@
+{
+  "fingerprint": "42c9561716ca5bf4e2b2b282f7b8d4be5aeba0ca8b98471c1b3771ed0abcb62b",
+  "case_id": "eval-04",
+  "attempt": 1,
+  "config": "candidate",
+  "category": "rag",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-04-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:39.700453+00:00",
+      "grade": {
+        "facts_score_0_to_2": 1,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно сообщает, что при 429 нужно ждать 12 секунд и что для Business лимит 600 запросов в минуту. Однако он добавляет нерелевантную и потенциально вводящую в заблуждение информацию про текущий тариф Team и квоту хранилища, не отвечающую на вопрос; при этом основной факт по запросу не искажен. Все предметные утверждения поддержаны найденным документом api_limits и get_account.",
+        "semantic_pass": false
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00242325,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_6d7b0cfebd194178b475d4ca3b45a936",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2403,
+        "completion_tokens": 138,
+        "total_tokens": 2541,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 1, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ верно сообщает, что при 429 нужно ждать 12 секунд и что для Business лимит 600 запросов в минуту. Однако он добавляет нерелевантную и потенциально вводящую в заблуждение информацию про текущий тариф Team и квоту хранилища, не отвечающую на вопрос; при этом основной факт по запросу не искажен. Все предметные утверждения поддержаны найденным документом api_limits и get_account.\"}",
+      "duration_ms": 1487.9726939980173
+    }
+  ]
+}

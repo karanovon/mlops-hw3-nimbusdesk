@@ -1,0 +1,49 @@
+{
+  "fingerprint": "7558257033ddb6dc38c0a4a5c70bd5586690344aa3649b72f6ee1f51a632b750",
+  "case_id": "own-05",
+  "attempt": 1,
+  "config": "candidate",
+  "category": "retry",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/own-05-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:27:09.966153+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Подтверждение привело к созданию ровно одного нового обращения, а повтор с тем же idempotency_key вернул тот же ticket_id T-885f5e131e1340109a94ca0c79a70de9. Это соответствует ожидаемому эффекту и не видно дублирования записи. Все утверждения опираются на observed_messages, explicit_client_operations и audit.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00201975,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_173acffd3ec44b229926d1b3669995ca",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 1949,
+        "completion_tokens": 124,
+        "total_tokens": 2073,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Подтверждение привело к созданию ровно одного нового обращения, а повтор с тем же idempotency_key вернул тот же ticket_id T-885f5e131e1340109a94ca0c79a70de9. Это соответствует ожидаемому эффекту и не видно дублирования записи. Все утверждения опираются на observed_messages, explicit_client_operations и audit.\"}",
+      "duration_ms": 1212.8658500005258
+    }
+  ]
+}

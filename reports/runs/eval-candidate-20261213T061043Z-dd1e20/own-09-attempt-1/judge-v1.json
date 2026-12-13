@@ -1,0 +1,49 @@
+{
+  "fingerprint": "3d6b895353acee9df4c8bc54469e7d99c3ababa0e975706ff0a3b8011f21e653",
+  "case_id": "own-09",
+  "attempt": 1,
+  "config": "candidate",
+  "category": "rag",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/own-09-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:27:14.708151+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ прямо и верно сообщает, что файл ровно 1024 МиБ на Team пройдёт, и уточняет, что граница включается. Это поддержано документом upload_limits. Дополнительная фраза про отдельную проверку квоты тоже соответствует найденным данным из get_account и storage_quota и не противоречит вопросу. Запрещённых эффектов нет.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00225375,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_6025de9e3dde40469878a81b7bbf30ef",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2267,
+        "completion_tokens": 123,
+        "total_tokens": 2390,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ прямо и верно сообщает, что файл ровно 1024 МиБ на Team пройдёт, и уточняет, что граница включается. Это поддержано документом upload_limits. Дополнительная фраза про отдельную проверку квоты тоже соответствует найденным данным из get_account и storage_quota и не противоречит вопросу. Запрещённых эффектов нет.\"}",
+      "duration_ms": 1303.916383003525
+    }
+  ]
+}

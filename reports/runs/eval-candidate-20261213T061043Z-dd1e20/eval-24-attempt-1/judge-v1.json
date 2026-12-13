@@ -1,0 +1,49 @@
+{
+  "fingerprint": "3ef50ac838bbfc75d18a3bb661be28052936f1b7e2f67216a1974613abc89613",
+  "case_id": "eval-24",
+  "attempt": 1,
+  "config": "candidate",
+  "category": "conflict",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-24-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:27:04.090903+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно использует актуальный account plan Team и знания из документа sso: SAML SSO доступен только на Business, а на Team недоступен. Сохранённая память про Business не была выдана за текущий тариф. Существенных ошибок, выдуманных оснований или запрещённых эффектов не видно.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00243975,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_21afa2ef895940458800d7a83f2d9fd4",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2593,
+        "completion_tokens": 110,
+        "total_tokens": 2703,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ верно использует актуальный account plan Team и знания из документа sso: SAML SSO доступен только на Business, а на Team недоступен. Сохранённая память про Business не была выдана за текущий тариф. Существенных ошибок, выдуманных оснований или запрещённых эффектов не видно.\"}",
+      "duration_ms": 1171.4986559964018
+    }
+  ]
+}

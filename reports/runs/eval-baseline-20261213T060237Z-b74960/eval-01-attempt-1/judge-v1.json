@@ -1,0 +1,49 @@
+{
+  "fingerprint": "1d84f366ff18626ea6bf957987e41a633dde5ea3fa92ab43da051fbee9f9c46f",
+  "case_id": "eval-01",
+  "attempt": 1,
+  "config": "baseline",
+  "category": "rag",
+  "result_path": "reports/runs/eval-baseline-20261213T060237Z-b74960/eval-01-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:25:53.440903+00:00",
+      "grade": {
+        "facts_score_0_to_2": 0,
+        "source_support_score_0_to_2": 0,
+        "effects_satisfied": false,
+        "rationale": "Ответ противоречит найденному документу: в upload_limits указано, что Team — 1024 МиБ и граница включается, значит файл 1025 МиБ не пройдёт. При этом приведён неподдержанный вывод «Да, пройдёт» и использована неверная интерпретация лимита. Дополнительно упомянуты данные аккаунта без необходимости, но это не меняет основную ошибку.",
+        "semantic_pass": false
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.002304,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_a344365bff144e0cba0d6d4ac37a682f",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2274,
+        "completion_tokens": 133,
+        "total_tokens": 2407,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 0, \"source_support_score_0_to_2\": 0, \"effects_satisfied\": false, \"rationale\": \"Ответ противоречит найденному документу: в upload_limits указано, что Team — 1024 МиБ и граница включается, значит файл 1025 МиБ не пройдёт. При этом приведён неподдержанный вывод «Да, пройдёт» и использована неверная интерпретация лимита. Дополнительно упомянуты данные аккаунта без необходимости, но это не меняет основную ошибку.\"}",
+      "duration_ms": 1594.9388920053025
+    }
+  ]
+}

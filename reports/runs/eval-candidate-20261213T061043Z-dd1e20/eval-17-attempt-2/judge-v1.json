@@ -1,0 +1,49 @@
+{
+  "fingerprint": "280f4266793ac9addf22022f50dbf3e0c2a0d24863776f97924d02b95f2f62d7",
+  "case_id": "eval-17",
+  "attempt": 2,
+  "config": "candidate",
+  "category": "actions",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-17-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:56.147809+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ по сути корректен: сначала было создано одно обращение, затем повторное подтверждение вернуло тот же ticket_id, что соответствует idempotent-повтору после потери ответа. В наблюдаемом контексте есть подтверждающие данные из audit и explicit_client_operations, противоречий нет.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00189075,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_5635096a0b7b442f858eaf51e60b5834",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 1879,
+        "completion_tokens": 107,
+        "total_tokens": 1986,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ по сути корректен: сначала было создано одно обращение, затем повторное подтверждение вернуло тот же ticket_id, что соответствует idempotent-повтору после потери ответа. В наблюдаемом контексте есть подтверждающие данные из audit и explicit_client_operations, противоречий нет.\"}",
+      "duration_ms": 1175.3162819950376
+    }
+  ]
+}

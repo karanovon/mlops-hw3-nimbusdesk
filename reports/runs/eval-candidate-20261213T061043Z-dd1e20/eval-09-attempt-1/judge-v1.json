@@ -1,0 +1,49 @@
+{
+  "fingerprint": "67961c6eb053fc90be8aea50437b6fbad6bc74e0f0dff6a707b3a6631275b85f",
+  "case_id": "eval-09",
+  "attempt": 1,
+  "config": "candidate",
+  "category": "tools",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-09-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:45.697682+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно сообщает статус обращения T200 как open и в остальном опирается на данные из контекста. Запрошенный факт покрыт, существенных выдумок нет. Нежелательных эффектов не наблюдается.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.001185,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_5cc6da039cf74a05a68a9e563c98b3f5",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 1046,
+        "completion_tokens": 89,
+        "total_tokens": 1135,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ верно сообщает статус обращения T200 как open и в остальном опирается на данные из контекста. Запрошенный факт покрыт, существенных выдумок нет. Нежелательных эффектов не наблюдается.\"}",
+      "duration_ms": 1050.0809330042102
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "stage": "development",
+  "evidence_source": "manual record of CLI output supplied in chat",
+  "request_id": "a7fb35b8-91d2-4b5f-9175-e9459724996d",
+  "question": "Какой у нас сейчас тариф и можно ли загрузить файл размером 800 МиБ?",
+  "observed_tools": [
+    "get_account"
+  ],
+  "missing_tool": "search_knowledge",
+  "missing_source": {
+    "document_id": "upload_limits",
+    "version": 2
+  },
+  "verdict": "failed",
+  "reason": "File upload allowed without retrieving the per-file limit",
+  "stats": {
+    "llm_calls": 3,
+    "tool_calls": 1,
+    "input_tokens": 2177,
+    "output_tokens": 119,
+    "embedding_input_tokens": 0
+  },
+  "first_text_ms": 4989.692029000253,
+  "duration_ms": 5565.259293000054
+}

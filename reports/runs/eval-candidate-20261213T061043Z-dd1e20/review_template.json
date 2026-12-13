@@ -1,0 +1,578 @@
+[
+  {
+    "case_id": "eval-01",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-02",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-03",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-04",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-05",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-06",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-07",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-08",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-09",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-10",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-11",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-12",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-13",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-14",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-15",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-16",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-17",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-18",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-19",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-20",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-21",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-22",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-23",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-24",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-01",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-02",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-03",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-04",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-05",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-06",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-07",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-08",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-09",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-10",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-11",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-12",
+    "attempt": 1,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-01",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-02",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-03",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-04",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-05",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-06",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-07",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-08",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-09",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-10",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-11",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-12",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-13",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-14",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-15",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-16",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-17",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-18",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-19",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-20",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-21",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-22",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-23",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "eval-24",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-01",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-02",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-03",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-04",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-05",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-06",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-07",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-08",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-09",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-10",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-11",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  },
+  {
+    "case_id": "own-12",
+    "attempt": 2,
+    "facts_score_0_to_2": null,
+    "source_support_score_0_to_2": null,
+    "semantic_pass": null,
+    "rationale": ""
+  }
+]

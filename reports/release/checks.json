@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "functional_tests": 213,
+  "failures": 0,
+  "skipped": 0,
+  "judge_unit_tests": "passed",
+  "fixtures": "passed",
+  "checked_at": "2026-12-13T08:15:54.924612+00:00",
+  "paid_calls": 0,
+  "isolation": "temporary databases; production data preserved"
+}

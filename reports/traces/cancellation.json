@@ -1,0 +1,104 @@
+{
+  "origin": "controlled offline ASGI disconnect; agent mocked, no paid LLM",
+  "request": {
+    "request_id": "4e9500de-5f85-4ea8-98df-dfe8c4985ecb",
+    "dialogue_id": "36f1f53e-e0dc-4c18-a871-3bef97e7b7bf",
+    "state": "cancelled",
+    "answer": "Незавершённый текст",
+    "response": {
+      "proposals": []
+    },
+    "error_code": "client_disconnected",
+    "config_version": "baseline-v1",
+    "config_hash": "13f93d7879de59aaa4b55b20e88a4bc7425f137982f70b0d74b3d8cad02da70c",
+    "configuration": {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "pricing": {
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "currency": "USD",
+        "checked_on": "2026-12-12",
+        "embedding_source": "https://openai.com/api/pricing/",
+        "input_per_million": 0.75,
+        "output_per_million": 4.5,
+        "cached_input_per_million": 0.075,
+        "embedding_input_per_million": 0.02
+      },
+      "memory_top_k": 3,
+      "max_llm_calls": 5,
+      "config_version": "baseline-v1",
+      "max_tool_calls": 8,
+      "prompt_version": "agent-v5",
+      "max_concurrency": 4,
+      "max_input_bytes": 30000,
+      "max_input_tokens": 12000,
+      "reasoning_effort": "none",
+      "max_history_turns": 10,
+      "llm_timeout_seconds": 25,
+      "parallel_tool_calls": false,
+      "memory_context_bytes": 4000,
+      "tool_timeout_seconds": 20,
+      "max_completion_tokens": 800,
+      "cleanup_timeout_seconds": 5,
+      "max_repeated_tool_calls": 2,
+      "max_total_output_tokens": 2400,
+      "request_timeout_seconds": 60
+    },
+    "metrics": {
+      "stats": {},
+      "duration_ms": 133.67598300101236,
+      "first_text_ms": 132.76343700272264,
+      "estimated_cost": {
+        "amount": null,
+        "reason": "usage_unavailable",
+        "complete": false,
+        "currency": "USD"
+      },
+      "usage_complete": false,
+      "llm_usage_complete": false,
+      "embedding_usage_complete": true,
+      "usage_unavailable_reason": "request_interrupted_or_usage_missing"
+    },
+    "created_at": "2026-12-13T08:15:26.056131+00:00",
+    "deadline_at": "2026-12-13T08:16:26.038764+00:00",
+    "finished_at": "2026-12-13T08:15:26.194824+00:00"
+  },
+  "events": [
+    {
+      "event_id": 1,
+      "event_type": "request_context",
+      "elapsed_ms": 28.295335003349464,
+      "payload": {
+        "type": "request_context",
+        "question": "Прервать",
+        "principal": {
+          "role": "user",
+          "user_id": "alice",
+          "tenant_id": "aurora"
+        }
+      }
+    },
+    {
+      "event_id": 2,
+      "event_type": "history_loaded",
+      "elapsed_ms": 51.99780499970075,
+      "payload": {
+        "type": "history_loaded",
+        "messages": []
+      }
+    },
+    {
+      "event_id": 3,
+      "event_type": "client_disconnected",
+      "elapsed_ms": 133.65161499677924,
+      "payload": {
+        "type": "client_disconnected"
+      }
+    }
+  ],
+  "history": [],
+  "observed": {
+    "client_disconnected": true,
+    "partial_answer_persisted": true,
+    "completed_history_turns": 0
+  }
+}

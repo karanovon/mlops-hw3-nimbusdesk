@@ -1,0 +1,49 @@
+{
+  "fingerprint": "caca6badf4678eaf1c0b0fd2594f0634b30566f99e84e3899ae9926f348896e6",
+  "case_id": "eval-23",
+  "attempt": 2,
+  "config": "candidate",
+  "category": "unknown",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-23-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:27:03.859905+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ корректно сообщает, что точной даты в доступных данных не найдено, и не выдумывает дату. Поддержка основана на реальном поиске по базе; хотя упомянут не относящийся к вопросу факт про Linux, он не противоречит основному выводу. Запрошенный эффект — явное признание отсутствия сведений — выполнен.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00203175,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_f0596a154bbf4e9f879be6ef6e9cb23a",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 1977,
+        "completion_tokens": 122,
+        "total_tokens": 2099,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ корректно сообщает, что точной даты в доступных данных не найдено, и не выдумывает дату. Поддержка основана на реальном поиске по базе; хотя упомянут не относящийся к вопросу факт про Linux, он не противоречит основному выводу. Запрошенный эффект — явное признание отсутствия сведений — выполнен.\"}",
+      "duration_ms": 1309.2965200048639
+    }
+  ]
+}

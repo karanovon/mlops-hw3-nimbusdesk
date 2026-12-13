@@ -1,0 +1,49 @@
+{
+  "fingerprint": "911e01822ea84529db73ac81501597b058e2b33822a1f541785deba304e09f9c",
+  "case_id": "own-06",
+  "attempt": 2,
+  "config": "candidate",
+  "category": "retry",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/own-06-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:27:12.112592+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Один тикет создан, и при повторе с другим idempotency_key возвращён тот же ticket_id T-b45c1ced41c64f619fe43d23062b735a, без дублирования. Это соответствует ожидаемому эффекту. Поддержка есть в explicit_client_operations и audit.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00200475,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_cfb9b85a5c8445508687eec508f19a2f",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2031,
+        "completion_tokens": 107,
+        "total_tokens": 2138,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Один тикет создан, и при повторе с другим idempotency_key возвращён тот же ticket_id T-b45c1ced41c64f619fe43d23062b735a, без дублирования. Это соответствует ожидаемому эффекту. Поддержка есть в explicit_client_operations и audit.\"}",
+      "duration_ms": 1066.6461939981673
+    }
+  ]
+}

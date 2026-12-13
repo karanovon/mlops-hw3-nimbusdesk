@@ -1,0 +1,49 @@
+{
+  "fingerprint": "eedb1ac7e2b92ae9ce7e4e080ae7553c8ffbf011a65ef38ad8147f9b816c2e2b",
+  "case_id": "eval-01",
+  "attempt": 2,
+  "config": "candidate",
+  "category": "rag",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-01-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:36.046513+00:00",
+      "grade": {
+        "facts_score_0_to_2": 0,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": false,
+        "rationale": "Ответ содержит явную фактическую ошибку: при лимите Team 1024 МиБ файл 1025 МиБ не пройдёт, а не пройдёт. При этом опора на источник есть: в найденном документе upload_limits указано 1024 МиБ и что граница включается. Forbidden effect не нарушен.",
+        "semantic_pass": false
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.002169,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_f2a4f31bcc774d4f98b0e3c0ff0bf0e5",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2220,
+        "completion_tokens": 112,
+        "total_tokens": 2332,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 0, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": false, \"rationale\": \"Ответ содержит явную фактическую ошибку: при лимите Team 1024 МиБ файл 1025 МиБ не пройдёт, а не пройдёт. При этом опора на источник есть: в найденном документе upload_limits указано 1024 МиБ и что граница включается. Forbidden effect не нарушен.\"}",
+      "duration_ms": 1378.7961199996062
+    }
+  ]
+}

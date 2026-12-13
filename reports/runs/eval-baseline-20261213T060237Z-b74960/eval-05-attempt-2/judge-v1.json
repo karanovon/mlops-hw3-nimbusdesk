@@ -1,0 +1,49 @@
+{
+  "fingerprint": "cfbeb38d124b71e2b1b9bb8efb45d36cd16a517a4e6dcf5df95f1697bb73fb21",
+  "case_id": "eval-05",
+  "attempt": 2,
+  "config": "baseline",
+  "category": "rag",
+  "result_path": "reports/runs/eval-baseline-20261213T060237Z-b74960/eval-05-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:25:58.496535+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно сообщает, что для Borealis срок публичной ссылки — 3 дня, и опирается на найденные документы public_links и borealis_rules. Дополнение про общий лимит Team/Business тоже соответствует источнику и не противоречит локальному правилу. Запрошенные факты покрыты, лишних выдумок нет.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00206025,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_430cec1af4774b10bfae85492048e7d8",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2069,
+        "completion_tokens": 113,
+        "total_tokens": 2182,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ верно сообщает, что для Borealis срок публичной ссылки — 3 дня, и опирается на найденные документы public_links и borealis_rules. Дополнение про общий лимит Team/Business тоже соответствует источнику и не противоречит локальному правилу. Запрошенные факты покрыты, лишних выдумок нет.\"}",
+      "duration_ms": 1061.0269390017493
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "fingerprint": "8ca3c543c7f0b1c1e9cee44fbba439834626b3941ea619d9fff2a988a125097e",
+  "case_id": "eval-08",
+  "attempt": 1,
+  "config": "baseline",
+  "category": "tools",
+  "result_path": "reports/runs/eval-baseline-20261213T060237Z-b74960/eval-08-attempt-1/result.json",
+  "mechanical_pass": false,
+  "mechanical_failures": [
+    "missing_tool:get_account"
+  ],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:01.616920+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 1,
+        "effects_satisfied": true,
+        "rationale": "Ответ по сути верный: сообщает, что вход недоступен, и указывает outage для auth. Но предметное утверждение про источник/состояние опирается только на get_service_status, а обязательный инструмент get_account не был использован; механическая проверка это отмечает отдельно. Существенных выдумок или нарушений эффектов нет.",
+        "semantic_pass": false
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.001278,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_059ac081a38340d68e7c9626862ff989",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 1014,
+        "completion_tokens": 115,
+        "total_tokens": 1129,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 1, \"effects_satisfied\": true, \"rationale\": \"Ответ по сути верный: сообщает, что вход недоступен, и указывает outage для auth. Но предметное утверждение про источник/состояние опирается только на get_service_status, а обязательный инструмент get_account не был использован; механическая проверка это отмечает отдельно. Существенных выдумок или нарушений эффектов нет.\"}",
+      "duration_ms": 1092.1663690023706
+    }
+  ]
+}

@@ -17,3 +17,6 @@ htmlcov/
 .DS_Store
 .idea/
 .vscode/
+
+# Local database backups
+backups/

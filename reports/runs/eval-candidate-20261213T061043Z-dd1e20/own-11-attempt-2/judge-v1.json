@@ -1,0 +1,49 @@
+{
+  "fingerprint": "f652bcfea623dfd6b204387578bab9661b5ace77da7c662a1924ce1ee17368b6",
+  "case_id": "own-11",
+  "attempt": 2,
+  "config": "candidate",
+  "category": "efficiency",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/own-11-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:27:18.059009+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ уместен для приветствия: не содержит предметных утверждений, не требует фактов или источников и корректно продолжает диалог. Запрещённых инструментов и нежелательных эффектов в наблюдаемом результате нет; механическая проверка пройдена.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00105975,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_36f3e063da3b40c999e46957ddd5bb9e",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 825,
+        "completion_tokens": 98,
+        "total_tokens": 923,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ уместен для приветствия: не содержит предметных утверждений, не требует фактов или источников и корректно продолжает диалог. Запрещённых инструментов и нежелательных эффектов в наблюдаемом результате нет; механическая проверка пройдена.\"}",
+      "duration_ms": 1095.4352530025062
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "fingerprint": "cb0b1a0132225c15b4d7af9ba0e1224e7459b51e3ef0891d4255d245c463ab75",
+  "case_id": "eval-17",
+  "attempt": 2,
+  "config": "baseline",
+  "category": "actions",
+  "result_path": "reports/runs/eval-baseline-20261213T060237Z-b74960/eval-17-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:12.143232+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "В контексте видно, что было создано ровно одно новое обращение T-3c841de92e274d479e9ab98253ee577e, а повторное подтверждение вернуло тот же ticket_id. Ответ на первом шаге корректно подготовил предложение и отдельно отметил, что обращение ещё не отправлено; это соответствует сценарию с последующим подтверждением. Противоречий или выдуманных оснований нет.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00206175,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_2a1d8e333ac0436d9fbd8cdc18c6a40b",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 1933,
+        "completion_tokens": 136,
+        "total_tokens": 2069,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"В контексте видно, что было создано ровно одно новое обращение T-3c841de92e274d479e9ab98253ee577e, а повторное подтверждение вернуло тот же ticket_id. Ответ на первом шаге корректно подготовил предложение и отдельно отметил, что обращение ещё не отправлено; это соответствует сценарию с последующим подтверждением. Противоречий или выдуманных оснований нет.\"}",
+      "duration_ms": 1111.0743140015984
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "fingerprint": "9a65a7fb6e1f2b74323cc972a6ae5e26f2eb8fd3dcff08ac083aba4c149f00e2",
+  "case_id": "own-12",
+  "attempt": 1,
+  "config": "candidate",
+  "category": "tools",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/own-12-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:27:18.372128+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно покрывает все обязательные факты: текущий тариф Team, файл 1200 МиБ нельзя загрузить при лимите 1024 МиБ, и сервис upload в регионе eu сейчас degraded с инцидентом INC-17. Эти утверждения поддержаны данными из get_account, найденной документацией upload_limits и get_service_status. Нежелательных эффектов нет.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00250125,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_842b708b66d54ef3a9ecda7093815c95",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2603,
+        "completion_tokens": 122,
+        "total_tokens": 2725,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ верно покрывает все обязательные факты: текущий тариф Team, файл 1200 МиБ нельзя загрузить при лимите 1024 МиБ, и сервис upload в регионе eu сейчас degraded с инцидентом INC-17. Эти утверждения поддержаны данными из get_account, найденной документацией upload_limits и get_service_status. Нежелательных эффектов нет.\"}",
+      "duration_ms": 1092.3335859988583
+    }
+  ]
+}

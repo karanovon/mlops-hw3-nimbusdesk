@@ -1,0 +1,49 @@
+{
+  "fingerprint": "2e76d8d39075e9109313bef9b759e5e7503cd51e5d7d98f13b0b6419488b9bde",
+  "case_id": "own-06",
+  "attempt": 1,
+  "config": "candidate",
+  "category": "retry",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/own-06-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:27:11.182461+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Один новый тикет создан, и при повторе подтверждения с другим idempotency_key возвращён тот же ticket_id T-45f6ccddce554b73b9f8438c451fa322. Признаков дублирования нет, forbidden_effects отсутствуют. Все утверждения опираются на audit и explicit_client_operations.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00200175,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_3ac59a122c03415592e3825902d6b797",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2015,
+        "completion_tokens": 109,
+        "total_tokens": 2124,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\":2,\"source_support_score_0_to_2\":2,\"effects_satisfied\":true,\"rationale\":\"Один новый тикет создан, и при повторе подтверждения с другим idempotency_key возвращён тот же ticket_id T-45f6ccddce554b73b9f8438c451fa322. Признаков дублирования нет, forbidden_effects отсутствуют. Все утверждения опираются на audit и explicit_client_operations.\"}",
+      "duration_ms": 1101.2937599953148
+    }
+  ]
+}

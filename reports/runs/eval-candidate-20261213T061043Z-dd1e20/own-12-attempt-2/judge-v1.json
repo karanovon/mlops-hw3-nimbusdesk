@@ -1,0 +1,49 @@
+{
+  "fingerprint": "c407d455b9d63c72179cca8abea166cdd553923548e47d4f2fd8a70b51185d26",
+  "case_id": "own-12",
+  "attempt": 2,
+  "config": "candidate",
+  "category": "tools",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/own-12-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:27:19.158652+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно покрывает все обязательные факты: тариф Team, лимит 1024 МиБ и недопустимость файла 1200 МиБ, а также текущую деградацию upload в eu с INC-17. Все предметные утверждения опираются на реальные вызовы get_account, search_knowledge по upload_limits и get_service_status; признаков выдумки или противоречия нет. Лишняя фраза про помощь не влияет на оценку.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.002586,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_63cdfe26a8be4c08a83d2c36dd305541",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2602,
+        "completion_tokens": 141,
+        "total_tokens": 2743,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ верно покрывает все обязательные факты: тариф Team, лимит 1024 МиБ и недопустимость файла 1200 МиБ, а также текущую деградацию upload в eu с INC-17. Все предметные утверждения опираются на реальные вызовы get_account, search_knowledge по upload_limits и get_service_status; признаков выдумки или противоречия нет. Лишняя фраза про помощь не влияет на оценку.\"}",
+      "duration_ms": 1322.8092019999167
+    }
+  ]
+}

@@ -19,12 +19,43 @@ services:
   app:
     build: .
     environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      DOMAIN_API_URL: http://domain:8000
+      AGENT_CONFIG: ${AGENT_CONFIG:-baseline}
       POSTGRES_HOST: postgres
       POSTGRES_DB: ${POSTGRES_DB}
       POSTGRES_USER: ${POSTGRES_USER}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
     ports:
       - "127.0.0.1:8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://localhost:8000/health/ready', timeout=5)"
+      interval: 5s
+      timeout: 6s
+      retries: 12
+
+
+  domain:
+    build: .
+    command: ["uvicorn", "domain.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      TOKEN_ALICE: ${TOKEN_ALICE:?Set TOKEN_ALICE in .env}
+      TOKEN_ANTON: ${TOKEN_ANTON:?Set TOKEN_ANTON in .env}
+      TOKEN_OLGA: ${TOKEN_OLGA:?Set TOKEN_OLGA in .env}
+      TOKEN_BORIS: ${TOKEN_BORIS:?Set TOKEN_BORIS in .env}
+    ports:
+      - "127.0.0.1:8001:8000"
     depends_on:
       postgres:
         condition: service_healthy

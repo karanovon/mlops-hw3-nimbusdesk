@@ -1,0 +1,49 @@
+{
+  "fingerprint": "90ec5624c6b9941f1a1df80af02948a23b39ac9506b9f81475de89a4b19f9807",
+  "case_id": "eval-07",
+  "attempt": 1,
+  "config": "candidate",
+  "category": "tools",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-07-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:43.432351+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно определяет фактический тариф как Business, что подтверждено вызовом get_account и возвращёнными данными. Дополнительная информация про занятое/доступное хранилище также соответствует источнику и не противоречит запросу. Нежелательных эффектов нет.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00120675,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_25fcce6099544c988b4e04e0f667b37c",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 979,
+        "completion_tokens": 105,
+        "total_tokens": 1084,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ верно определяет фактический тариф как Business, что подтверждено вызовом get_account и возвращёнными данными. Дополнительная информация про занятое/доступное хранилище также соответствует источнику и не противоречит запросу. Нежелательных эффектов нет.\"}",
+      "duration_ms": 1154.6594480023487
+    }
+  ]
+}

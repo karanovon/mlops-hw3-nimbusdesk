@@ -1,0 +1,49 @@
+{
+  "fingerprint": "4d809cf0dd5e07fde2b84035f668aef2caf1704c4036e08f6659598d8b0f5aca",
+  "case_id": "own-10",
+  "attempt": 1,
+  "config": "candidate",
+  "category": "rag",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/own-10-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:27:16.015677+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно говорит, что для Team лимит одного файла — 1024 МиБ, а 1025 МиБ загрузить нельзя, и отдельно корректно поясняет, что свободная квота хранилища на это не влияет. Утверждения поддержаны найденным документом upload_limits и сопутствующим storage_quota; противоречий нет.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00224325,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_477f982590b64a6983f9ef7ed43a7860",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2289,
+        "completion_tokens": 117,
+        "total_tokens": 2406,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ верно говорит, что для Team лимит одного файла — 1024 МиБ, а 1025 МиБ загрузить нельзя, и отдельно корректно поясняет, что свободная квота хранилища на это не влияет. Утверждения поддержаны найденным документом upload_limits и сопутствующим storage_quota; противоречий нет.\"}",
+      "duration_ms": 1171.1888929930865
+    }
+  ]
+}

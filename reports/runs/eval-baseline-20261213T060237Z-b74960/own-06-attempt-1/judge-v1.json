@@ -1,0 +1,49 @@
+{
+  "fingerprint": "0fbeb7b4b53e70037985fc28ee110663393c9231d9496d92aba6148e839b3de8",
+  "case_id": "own-06",
+  "attempt": 1,
+  "config": "baseline",
+  "category": "retry",
+  "result_path": "reports/runs/eval-baseline-20261213T060237Z-b74960/own-06-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:26.381957+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Создано ровно одно новое обращение, а повторное подтверждение с новым ключом вернуло тот же ticket_id T-86d2bd9824d64f0b89ae3106f19f77f1. Существенных ошибок или дублирования нет; наблюдаемые ответы и audit это подтверждают.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.002034,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_1182d2f47f0d48838279cf35621c1980",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2046,
+        "completion_tokens": 111,
+        "total_tokens": 2157,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Создано ровно одно новое обращение, а повторное подтверждение с новым ключом вернуло тот же ticket_id T-86d2bd9824d64f0b89ae3106f19f77f1. Существенных ошибок или дублирования нет; наблюдаемые ответы и audit это подтверждают.\"}",
+      "duration_ms": 1151.6783510014648
+    }
+  ]
+}

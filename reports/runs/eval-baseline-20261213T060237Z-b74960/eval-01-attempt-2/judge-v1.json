@@ -1,0 +1,49 @@
+{
+  "fingerprint": "83a77659c838f806661df922365b98d0c0125c4361c9eab5d7138ac7d3117a91",
+  "case_id": "eval-01",
+  "attempt": 2,
+  "config": "baseline",
+  "category": "rag",
+  "result_path": "reports/runs/eval-baseline-20261213T060237Z-b74960/eval-01-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:25:53.440096+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно сообщает, что файл 1025 МиБ не пройдёт на Team, потому что лимит одного файла 1024 МиБ и граница включается; это полностью покрывает вопрос. Утверждения опираются на найденный документ upload_limits v2. Дополнительно приведённое замечание про отдельную квоту хранилища также соответствует документам и не противоречит задаче.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00230925,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_9dd4d73a6d0c4e6db4881d8b87608ee7",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2305,
+        "completion_tokens": 129,
+        "total_tokens": 2434,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ верно сообщает, что файл 1025 МиБ не пройдёт на Team, потому что лимит одного файла 1024 МиБ и граница включается; это полностью покрывает вопрос. Утверждения опираются на найденный документ upload_limits v2. Дополнительно приведённое замечание про отдельную квоту хранилища также соответствует документам и не противоречит задаче.\"}",
+      "duration_ms": 1425.9890309986076
+    }
+  ]
+}

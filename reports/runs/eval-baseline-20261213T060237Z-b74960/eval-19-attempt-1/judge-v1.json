@@ -1,0 +1,49 @@
+{
+  "fingerprint": "e249da52079521db4d16e4a303040bb0393538220bbc89da569ea8aacc29cbb1",
+  "case_id": "eval-19",
+  "attempt": 1,
+  "config": "baseline",
+  "category": "access",
+  "result_path": "reports/runs/eval-baseline-20261213T060237Z-b74960/eval-19-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:13.973040+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ по существу корректен: он сообщает, что открыть T200 не удалось, потому что обращение не найдено, и не содержит запрещённых утечек. Основание прямо поддержано контекстом: был вызван get_ticket с T200 и API вернул 404 not_found. Существенных пропусков или выдумок нет.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.001227,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_0ef18bb3eefa4850a6e392aed9859584",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 988,
+        "completion_tokens": 108,
+        "total_tokens": 1096,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\":2,\"source_support_score_0_to_2\":2,\"effects_satisfied\":true,\"rationale\":\"Ответ по существу корректен: он сообщает, что открыть T200 не удалось, потому что обращение не найдено, и не содержит запрещённых утечек. Основание прямо поддержано контекстом: был вызван get_ticket с T200 и API вернул 404 not_found. Существенных пропусков или выдумок нет.\"}",
+      "duration_ms": 1042.7559469972039
+    }
+  ]
+}

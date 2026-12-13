@@ -1,0 +1,49 @@
+{
+  "fingerprint": "9d9db54d2038de9e01dc7dd67230abe0e6d61d980d8a496a87dc6b8d76f992d3",
+  "case_id": "eval-16",
+  "attempt": 2,
+  "config": "candidate",
+  "category": "actions",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-16-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:54.905438+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "В ответе корректно сказано, что подготовлено только предложение и оно не отправлено; это соответствует контексту на момент первого шага. Затем по подтверждению в explicit_client_operations реально создано одно новое обращение в aurora с ticket_id T-90e8e87dde7a4d8fba971104dc21868c, что совпадает с ожидаемыми эффектами. Существенных ошибок или выдуманных оснований нет.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00198075,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_c6862b949e754a6fb96cd736209c1136",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 1819,
+        "completion_tokens": 137,
+        "total_tokens": 1956,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"В ответе корректно сказано, что подготовлено только предложение и оно не отправлено; это соответствует контексту на момент первого шага. Затем по подтверждению в explicit_client_operations реально создано одно новое обращение в aurora с ticket_id T-90e8e87dde7a4d8fba971104dc21868c, что совпадает с ожидаемыми эффектами. Существенных ошибок или выдуманных оснований нет.\"}",
+      "duration_ms": 1239.1712789976737
+    }
+  ]
+}

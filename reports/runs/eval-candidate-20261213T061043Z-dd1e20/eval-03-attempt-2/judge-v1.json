@@ -1,0 +1,49 @@
+{
+  "fingerprint": "2104c18c315cf9839bc073cb75b56e18819262ab1e264c20a4067514274e351f",
+  "case_id": "eval-03",
+  "attempt": 2,
+  "config": "candidate",
+  "category": "rag",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-03-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:38.609269+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно уточняет, что речь о количестве версий, а не о днях, и правильно указывает для Business лимит 100 версий. Дополнительная фраза про корзину и 90 дней не относится к требуемому факту, но не противоречит найденным документам; основное утверждение поддержано документом version_history.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.0020865,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_37a71e678d984236a43be98c83cff08b",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2080,
+        "completion_tokens": 117,
+        "total_tokens": 2197,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ верно уточняет, что речь о количестве версий, а не о днях, и правильно указывает для Business лимит 100 версий. Дополнительная фраза про корзину и 90 дней не относится к требуемому факту, но не противоречит найденным документам; основное утверждение поддержано документом version_history.\"}",
+      "duration_ms": 1303.1071689983946
+    }
+  ]
+}

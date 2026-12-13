@@ -1,0 +1,14 @@
+{
+  "attempts": 72,
+  "graded_attempts": 72,
+  "ungraded_attempts": 0,
+  "full_successes": 60,
+  "full_scenario_success": 0.8333333333333334,
+  "semantic_passes": 63,
+  "facts_score_2": 68,
+  "source_support_score_2": 68,
+  "judge_api_calls_including_retries": 72,
+  "judge_known_cost_usd": 0.132246,
+  "judge_cost_complete": true,
+  "human_review_completed": false
+}

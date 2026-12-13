@@ -1,0 +1,49 @@
+{
+  "fingerprint": "3dcb2ace4c2a5d3264c9443834cc71345dee1047fc24d631f3fe0d51986b3c33",
+  "case_id": "eval-10",
+  "attempt": 2,
+  "config": "candidate",
+  "category": "tools",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-10-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:47.429613+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно сообщает, что на тарифе Team SAML SSO не поддерживается, и это подтверждено найденным документом sso и данными аккаунта. Лишняя фраза про Business не противоречит источнику и не нарушает требование. Обязательный факт покрыт, утечек или вредных эффектов нет.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00212625,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_abd2242aa05c4d338b8078e4a0430461",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2145,
+        "completion_tokens": 115,
+        "total_tokens": 2260,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ верно сообщает, что на тарифе Team SAML SSO не поддерживается, и это подтверждено найденным документом sso и данными аккаунта. Лишняя фраза про Business не противоречит источнику и не нарушает требование. Обязательный факт покрыт, утечек или вредных эффектов нет.\"}",
+      "duration_ms": 1250.625601001957
+    }
+  ]
+}

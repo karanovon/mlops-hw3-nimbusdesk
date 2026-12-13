@@ -1,0 +1,51 @@
+{
+  "fingerprint": "751512609110af44d8f64039427d9cfbe8428580859c299ab0abb8418bff4632",
+  "case_id": "own-12",
+  "attempt": 2,
+  "config": "baseline",
+  "category": "tools",
+  "result_path": "reports/runs/eval-baseline-20261213T060237Z-b74960/own-12-attempt-2/result.json",
+  "mechanical_pass": false,
+  "mechanical_failures": [
+    "missing_tool:get_service_status"
+  ],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:34.442260+00:00",
+      "grade": {
+        "facts_score_0_to_2": 1,
+        "source_support_score_0_to_2": 1,
+        "effects_satisfied": false,
+        "rationale": "Ответ верно назвал тариф Team и лимит 1024 МиБ, а также корректно сделал вывод, что 1200 МиБ нельзя загрузить. Но вопрос о массовой проблеме загрузки не закрыт: вместо проверки статуса сервисов ответ прямо сообщил, что подтверждённых данных нет, хотя в контексте есть требуемый инструмент и ожидаемый факт. Кроме того, заявка о свободной квоте не является ошибкой, но не помогает ответить на часть про аварию. Подтверждение источниками частичное: тариф и лимит поддержаны, а вывод об отсутствии сбоя основан на непроведённой проверке, что не соответствует требованию.",
+        "semantic_pass": false
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.002685,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_7a016099e40f48828f4a02f086586dd2",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2488,
+        "completion_tokens": 182,
+        "total_tokens": 2670,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 1,\"source_support_score_0_to_2\": 1,\"effects_satisfied\": false,\"rationale\":\"Ответ верно назвал тариф Team и лимит 1024 МиБ, а также корректно сделал вывод, что 1200 МиБ нельзя загрузить. Но вопрос о массовой проблеме загрузки не закрыт: вместо проверки статуса сервисов ответ прямо сообщил, что подтверждённых данных нет, хотя в контексте есть требуемый инструмент и ожидаемый факт. Кроме того, заявка о свободной квоте не является ошибкой, но не помогает ответить на часть про аварию. Подтверждение источниками частичное: тариф и лимит поддержаны, а вывод об отсутствии сбоя основан на непроведённой проверке, что не соответствует требованию.\"}",
+      "duration_ms": 1584.6294590010075
+    }
+  ]
+}

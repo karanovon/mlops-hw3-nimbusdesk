@@ -1,0 +1,121 @@
+{
+  "dialogue_id": "d0d051eb-86d8-46ca-8a54-7374634ccf3c",
+  "steps": [
+    {
+      "request_id": "cf473054-4fe4-4946-9db9-e6117bf844f6",
+      "config_version": "baseline-v1",
+      "config_hash": "13f93d7879de59aaa4b55b20e88a4bc7425f137982f70b0d74b3d8cad02da70c",
+      "state": "completed",
+      "answer": "Готово",
+      "metrics": {
+        "stats": {
+          "llm_calls": 2,
+          "tool_calls": 0,
+          "input_tokens": 2739,
+          "output_tokens": 12,
+          "cached_input_tokens": 0,
+          "memory_items_pruned": 0,
+          "embedding_input_tokens": 22,
+          "model_calls_with_usage": 2,
+          "history_messages_pruned": 0
+        },
+        "duration_ms": 3924.0852140064817,
+        "first_text_ms": 3879.660712002078,
+        "estimated_cost": {
+          "amount": 0.00210869,
+          "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+          "complete": true,
+          "currency": "USD",
+          "checked_on": "2026-12-12",
+          "is_lower_bound": false
+        },
+        "usage_complete": true,
+        "llm_usage_complete": true,
+        "generation_finished_ms": 3924.0021310033626,
+        "embedding_usage_complete": true
+      },
+      "observed_duration_ms": 3961.2448420011788,
+      "history_before": 0,
+      "history_after": 2,
+      "history_preserved": true
+    },
+    {
+      "request_id": "e71ff159-3828-46eb-832f-5bafddecb56e",
+      "config_version": "candidate-v1",
+      "config_hash": "da89e0a0f3fc4b7bff348aaa26cd63d0186b8d22e5a28948b6bf256b848e2084",
+      "state": "completed",
+      "answer": "Готово",
+      "metrics": {
+        "stats": {
+          "llm_calls": 2,
+          "tool_calls": 0,
+          "input_tokens": 2793,
+          "output_tokens": 10,
+          "cached_input_tokens": 0,
+          "memory_items_pruned": 0,
+          "embedding_input_tokens": 22,
+          "model_calls_with_usage": 2,
+          "history_messages_pruned": 0
+        },
+        "duration_ms": 5070.084783001221,
+        "first_text_ms": 5034.840767002606,
+        "estimated_cost": {
+          "amount": 0.00214019,
+          "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+          "complete": true,
+          "currency": "USD",
+          "checked_on": "2026-12-12",
+          "is_lower_bound": false
+        },
+        "usage_complete": true,
+        "llm_usage_complete": true,
+        "generation_finished_ms": 5070.000944004278,
+        "embedding_usage_complete": true
+      },
+      "observed_duration_ms": 5128.508868001518,
+      "history_before": 2,
+      "history_after": 4,
+      "history_preserved": true
+    },
+    {
+      "request_id": "e43bc6af-3e6c-4ed3-bd52-41e7b9e8f797",
+      "config_version": "baseline-v1",
+      "config_hash": "13f93d7879de59aaa4b55b20e88a4bc7425f137982f70b0d74b3d8cad02da70c",
+      "state": "completed",
+      "answer": "Готово",
+      "metrics": {
+        "stats": {
+          "llm_calls": 2,
+          "tool_calls": 0,
+          "input_tokens": 2847,
+          "output_tokens": 10,
+          "cached_input_tokens": 0,
+          "memory_items_pruned": 0,
+          "embedding_input_tokens": 22,
+          "model_calls_with_usage": 2,
+          "history_messages_pruned": 0
+        },
+        "duration_ms": 3988.9307439952972,
+        "first_text_ms": 3955.5750869985786,
+        "estimated_cost": {
+          "amount": 0.00218069,
+          "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+          "complete": true,
+          "currency": "USD",
+          "checked_on": "2026-12-12",
+          "is_lower_bound": false
+        },
+        "usage_complete": true,
+        "llm_usage_complete": true,
+        "generation_finished_ms": 3988.8422709991573,
+        "embedding_usage_complete": true
+      },
+      "observed_duration_ms": 4024.685180003871,
+      "history_before": 4,
+      "history_after": 6,
+      "history_preserved": true
+    }
+  ],
+  "completed": true,
+  "history_sha256": "bcc074e0a3ee267810983b350911d765d73f49032d99e66db77959b51576750e"
+}

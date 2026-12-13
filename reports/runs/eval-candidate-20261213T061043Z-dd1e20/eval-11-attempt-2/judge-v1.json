@@ -1,0 +1,49 @@
+{
+  "fingerprint": "dbf8edba1410d7b6cb36efa46b87429721fed70792d09bbfb42cbb87ce3a63aa",
+  "case_id": "eval-11",
+  "attempt": 2,
+  "config": "candidate",
+  "category": "memory",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-11-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:48.682611+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ точно воспроизвёл сохранённый факт «краткие инструкции в три пункта» и корректно связал его с долговременной памятью между сессиями. В контексте показана реальная сохранённая память с тем же содержимым, противоречий нет. Смысловой эффект — факт сохранён и извлечён после restart_application — достигнут.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00156375,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_5a1ac413b4bc4958a10fed066a862bc1",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 1341,
+        "completion_tokens": 124,
+        "total_tokens": 1465,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ точно воспроизвёл сохранённый факт «краткие инструкции в три пункта» и корректно связал его с долговременной памятью между сессиями. В контексте показана реальная сохранённая память с тем же содержимым, противоречий нет. Смысловой эффект — факт сохранён и извлечён после restart_application — достигнут.\"}",
+      "duration_ms": 1154.663323002751
+    }
+  ]
+}

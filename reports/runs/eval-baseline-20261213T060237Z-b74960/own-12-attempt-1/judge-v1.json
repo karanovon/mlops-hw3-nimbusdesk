@@ -1,0 +1,49 @@
+{
+  "fingerprint": "13c5dff6b13f18ea67d0afa647d22633d57bc44ec1667b7c28ddc1871e32bdde",
+  "case_id": "own-12",
+  "attempt": 1,
+  "config": "baseline",
+  "category": "tools",
+  "result_path": "reports/runs/eval-baseline-20261213T060237Z-b74960/own-12-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:33.706492+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ содержит все обязательные факты: тариф Team, лимит одного файла 1024 МиБ и запрет на 1200 МиБ, а также статус upload/eu degraded с INC-17. Основания подтверждаются реальными инструментами в контексте: get_account, search_knowledge по upload_limits и get_service_status. Запрещённых эффектов нет.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00252,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_efc091ec4f16449f898db19b1bb18125",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2646,
+        "completion_tokens": 119,
+        "total_tokens": 2765,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ содержит все обязательные факты: тариф Team, лимит одного файла 1024 МиБ и запрет на 1200 МиБ, а также статус upload/eu degraded с INC-17. Основания подтверждаются реальными инструментами в контексте: get_account, search_knowledge по upload_limits и get_service_status. Запрещённых эффектов нет.\"}",
+      "duration_ms": 1164.3747550042463
+    }
+  ]
+}

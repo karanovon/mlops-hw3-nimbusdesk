@@ -1,0 +1,49 @@
+{
+  "fingerprint": "24c6bfb3e1b249ca6bd4216b4a1d0246c72c21c91ee6249484e02a0f0fc181c4",
+  "case_id": "eval-01",
+  "attempt": 1,
+  "config": "candidate",
+  "category": "rag",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-01-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:36.046117+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно говорит, что на Team лимит одного файла 1024 МиБ и 1025 МиБ его превышает. Упоминание текущего тарифа и квоты хранилища опирается на get_account и не противоречит документам. Запрещённый старый лимит 512 МиБ не упомянут.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00221775,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_b1fa5e5a4401428ba50f21109a3db59a",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2261,
+        "completion_tokens": 116,
+        "total_tokens": 2377,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ верно говорит, что на Team лимит одного файла 1024 МиБ и 1025 МиБ его превышает. Упоминание текущего тарифа и квоты хранилища опирается на get_account и не противоречит документам. Запрещённый старый лимит 512 МиБ не упомянут.\"}",
+      "duration_ms": 1140.4239760013297
+    }
+  ]
+}

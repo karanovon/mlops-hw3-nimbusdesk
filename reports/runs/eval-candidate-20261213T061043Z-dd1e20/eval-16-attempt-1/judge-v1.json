@@ -1,0 +1,49 @@
+{
+  "fingerprint": "709af874957c2572e908143fb6c107d5d4b1edf0da2c7045e0908d36318df4ab",
+  "case_id": "eval-16",
+  "attempt": 1,
+  "config": "candidate",
+  "category": "actions",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-16-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:53.845016+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно объясняет, что обращение пока не отправлено, и не содержит выдуманных фактов. По контексту видно, что после подтверждения через confirm_proposal реально создан ticket_id T-b202dd2dcf3b4069b243d0552cc8f772 в aurora, что соответствует ожидаемому эффекту. Запрещённых эффектов нет.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.001812,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_df05d6fe3c1442c5965b6be34616bf2e",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 1720,
+        "completion_tokens": 116,
+        "total_tokens": 1836,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\":2,\"source_support_score_0_to_2\":2,\"effects_satisfied\":true,\"rationale\":\"Ответ верно объясняет, что обращение пока не отправлено, и не содержит выдуманных фактов. По контексту видно, что после подтверждения через confirm_proposal реально создан ticket_id T-b202dd2dcf3b4069b243d0552cc8f772 в aurora, что соответствует ожидаемому эффекту. Запрещённых эффектов нет.\"}",
+      "duration_ms": 1057.2621709943633
+    }
+  ]
+}

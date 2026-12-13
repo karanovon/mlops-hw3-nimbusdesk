@@ -1,0 +1,49 @@
+{
+  "fingerprint": "da07f9badd6309721222d83dcd868e7e12b04176417dc1874482189177b8ea29",
+  "case_id": "eval-12",
+  "attempt": 2,
+  "config": "candidate",
+  "category": "memory",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-12-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:49.840195+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно указывает Windows как текущую ОС, что соответствует обновлённой памяти версии 2 и требуемому факту. Существенных выдумок или противоречий нет; ссылка на память поддерживает утверждение. Запрещённый эффект — представление Linux как текущей ОС — отсутствует.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00160275,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_94d036f99ce740289b4f5a649e84486a",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 1489,
+        "completion_tokens": 108,
+        "total_tokens": 1597,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ верно указывает Windows как текущую ОС, что соответствует обновлённой памяти версии 2 и требуемому факту. Существенных выдумок или противоречий нет; ссылка на память поддерживает утверждение. Запрещённый эффект — представление Linux как текущей ОС — отсутствует.\"}",
+      "duration_ms": 1117.8559839972877
+    }
+  ]
+}

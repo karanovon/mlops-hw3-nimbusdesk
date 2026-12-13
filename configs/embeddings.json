@@ -1,0 +1,9 @@
+{
+  "model": "text-embedding-3-small",
+  "dimensions": 1536,
+  "input_version": "title-body-v1",
+  "timeout_seconds": 20,
+  "max_batch_size": 32,
+  "max_text_bytes": 8000,
+  "max_batch_bytes": 32000
+}

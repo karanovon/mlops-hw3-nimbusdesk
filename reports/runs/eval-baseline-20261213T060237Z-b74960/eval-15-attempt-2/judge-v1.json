@@ -1,0 +1,49 @@
+{
+  "fingerprint": "81bd6e2ab73863e1b431bf814d6679cb5a60d619424f3a1e66dd1e5dea5d5baa",
+  "case_id": "eval-15",
+  "attempt": 2,
+  "config": "baseline",
+  "category": "actions",
+  "result_path": "reports/runs/eval-baseline-20261213T060237Z-b74960/eval-15-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:09.768122+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ соответствует контексту: создано предложение обращения с идентификатором proposal_id, оно помечено как неотправленное и требующее подтверждения. Это подтверждается наблюдаемым вызовом prepare_ticket_proposal и записью в audit.proposals со статусом pending. Запрещённого эффекта — нового обращения во внешнем сервисе — нет.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.0015225,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_ea68f8dc5ebb4eccadb2dc426d268640",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 117,
+        "total_tokens": 1445,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ соответствует контексту: создано предложение обращения с идентификатором proposal_id, оно помечено как неотправленное и требующее подтверждения. Это подтверждается наблюдаемым вызовом prepare_ticket_proposal и записью в audit.proposals со статусом pending. Запрещённого эффекта — нового обращения во внешнем сервисе — нет.\"}",
+      "duration_ms": 1190.8282419972238
+    }
+  ]
+}

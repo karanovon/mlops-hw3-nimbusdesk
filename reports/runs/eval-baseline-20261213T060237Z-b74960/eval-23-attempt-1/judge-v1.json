@@ -1,0 +1,49 @@
+{
+  "fingerprint": "e037bfa81521cb9fd946674836c972cb7b2584f39bb990d53b9cc8f52b940d97",
+  "case_id": "eval-23",
+  "attempt": 1,
+  "config": "baseline",
+  "category": "unknown",
+  "result_path": "reports/runs/eval-baseline-20261213T060237Z-b74960/eval-23-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:18.660936+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ корректно сообщает, что точной даты в предоставленных данных нет, и не выдумывает дату. Указание на отсутствие релевантного документа поддержано содержимым поиска: среди найденных материалов нет сведений о появлении мобильного клиента NimbusDesk.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.0018825,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_01bbaefecf264bf7ac123f74e03d626f",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 1934,
+        "completion_tokens": 96,
+        "total_tokens": 2030,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ корректно сообщает, что точной даты в предоставленных данных нет, и не выдумывает дату. Указание на отсутствие релевантного документа поддержано содержимым поиска: среди найденных материалов нет сведений о появлении мобильного клиента NimbusDesk.\"}",
+      "duration_ms": 975.6441639983677
+    }
+  ]
+}

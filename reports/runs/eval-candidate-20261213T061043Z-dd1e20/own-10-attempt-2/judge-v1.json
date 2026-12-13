@@ -1,0 +1,49 @@
+{
+  "fingerprint": "d394c503a5f0bc758b556e7a100cf25a01f7e78156ca4ba455bc22bf36562300",
+  "case_id": "own-10",
+  "attempt": 2,
+  "config": "candidate",
+  "category": "rag",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/own-10-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:27:16.595062+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно сообщает, что для Team лимит одного файла — 1024 МиБ и 1025 МиБ не разрешён; также корректно отделяет лимит файла от общей квоты. Утверждения поддержаны найденным документом upload_limits и актуальными данными аккаунта; лишняя ссылка на занятость квоты не противоречит источникам.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00229725,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_e0f5bb5fa9ee4f1eb346d0fb709af366",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2349,
+        "completion_tokens": 119,
+        "total_tokens": 2468,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ верно сообщает, что для Team лимит одного файла — 1024 МиБ и 1025 МиБ не разрешён; также корректно отделяет лимит файла от общей квоты. Утверждения поддержаны найденным документом upload_limits и актуальными данными аккаунта; лишняя ссылка на занятость квоты не противоречит источникам.\"}",
+      "duration_ms": 1461.24762200634
+    }
+  ]
+}

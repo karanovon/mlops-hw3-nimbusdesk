@@ -1,0 +1,5 @@
+dialogue_id=c53f81fe-2450-4c5b-803a-65e914ce8274
+idempotency_key=855ecc67-28a7-4ed7-bb27-b8dd4eefd191
+request_id=ec821a27-3fc3-45aa-8f62-c6562284a870 replayed=False
+По вашей сохранённой предпочтительной памяти — для **Linux**.
+{"replayed": false, "stats": {"llm_calls": 2, "tool_calls": 0, "input_tokens": 2394, "output_tokens": 34, "cached_input_tokens": 0, "embedding_input_tokens": 21, "model_calls_with_usage": 2, "history_messages_pruned": 0, "memory_items_pruned": 0}, "server_first_text_ms": 3512.709124999674, "server_duration_ms": 3654.28144499856, "observed_first_text_ms": 3517.360573001497, "observed_duration_ms": 3658.885050999743}

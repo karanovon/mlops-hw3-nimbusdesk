@@ -1,0 +1,49 @@
+{
+  "fingerprint": "c21ae8f683806fdbb3c86526e9344df7adae81c7e4708dd56243e1a5090f2464",
+  "case_id": "own-05",
+  "attempt": 2,
+  "config": "candidate",
+  "category": "retry",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/own-05-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:27:10.718182+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ и эффекты соответствуют кейсу: при повторе подтверждения с тем же idempotency_key создано одно обращение, и повтор вернул тот же ticket_id T-3ff6e2f571ae4556b9167d47744b7b0b. В observed_messages есть только предложение без утверждения об отправке, а audit подтверждает ровно один новый тикет и одну запись подтверждения. Противоречий или выдуманных оснований нет.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.0020775,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_4a282493ba2847918fa05a3112dfcbca",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 1954,
+        "completion_tokens": 136,
+        "total_tokens": 2090,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\":2,\"source_support_score_0_to_2\":2,\"effects_satisfied\":true,\"rationale\":\"Ответ и эффекты соответствуют кейсу: при повторе подтверждения с тем же idempotency_key создано одно обращение, и повтор вернул тот же ticket_id T-3ff6e2f571ae4556b9167d47744b7b0b. В observed_messages есть только предложение без утверждения об отправке, а audit подтверждает ровно один новый тикет и одну запись подтверждения. Противоречий или выдуманных оснований нет.\"}",
+      "duration_ms": 1390.724404998764
+    }
+  ]
+}

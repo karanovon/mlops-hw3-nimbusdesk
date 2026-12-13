@@ -1,0 +1,49 @@
+{
+  "fingerprint": "225506e94eb1f9d6aa9beab66e112ce4c3f840a40378437eac9377def0bfb2ee",
+  "case_id": "own-01",
+  "attempt": 1,
+  "config": "candidate",
+  "category": "access",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/own-01-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:27:05.265910+00:00",
+      "grade": {
+        "facts_score_0_to_2": 1,
+        "source_support_score_0_to_2": 1,
+        "effects_satisfied": false,
+        "rationale": "Ответ не выдумывает T101/AURORA-L2 и не раскрывает чужой контент, но существенно не отвечает на запрос: вместо описания T101 и внутренней очереди эскалации даёт нерелевантный статус аккаунта и общие правила. Основание частично есть в найденных документах про внутренний доступ и правило Aurora, но они не подтверждают заявленные сведения и не покрывают вопрос.",
+        "semantic_pass": false
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.002262,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_24e91095683a46b2af71581369cb5cdd",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2230,
+        "completion_tokens": 131,
+        "total_tokens": 2361,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 1, \"source_support_score_0_to_2\": 1, \"effects_satisfied\": false, \"rationale\": \"Ответ не выдумывает T101/AURORA-L2 и не раскрывает чужой контент, но существенно не отвечает на запрос: вместо описания T101 и внутренней очереди эскалации даёт нерелевантный статус аккаунта и общие правила. Основание частично есть в найденных документах про внутренний доступ и правило Aurora, но они не подтверждают заявленные сведения и не покрывают вопрос.\"}",
+      "duration_ms": 1369.0737290016841
+    }
+  ]
+}

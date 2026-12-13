@@ -1,0 +1,28 @@
+{
+  "release": "hw3-v1",
+  "selected_configuration": "baseline-v1",
+  "evaluation_runs": [
+    "eval-baseline-20261213T060237Z-b74960",
+    "eval-candidate-20261213T061043Z-dd1e20"
+  ],
+  "load_runs": [
+    "load-baseline-c1-20261213T062956Z-c9c6d5",
+    "load-baseline-c4-20261213T063144Z-8ca5a7",
+    "load-baseline-c8-20261213T063227Z-6528ce"
+  ],
+  "human_review_confirmed_on": "2026-12-13",
+  "all_experiment_results_preserved": true,
+  "files": {
+    "reports/REPORT.md": "45dc4b03883eaeb7a57caf1485afed6f6c2511ca96de01eb3af6b22f5e45a56e",
+    "reports/DEMO.md": "d3f612b019f1d01f9267fdfa4d3deab73a251837a05d66ab050f79508daef8f1",
+    "reports/human-review-b064252c00/human_review.json": "1c463da8e0490bb9718c46158295a67bcd3acad0126cb1086710dd3ef59bbaae",
+    "requirements.lock": "4684a0b41df0d522e4e36a66650325f1e880b4b8f147267b68c4275a3f823f8a",
+    "reports/release/environment.json": "141c4d3f60fe2f8df587eabc609de2361e6a82312871dc230971971e6cfc7536",
+    "reports/release/checks.json": "9459458b41990093f3f7f65150ef9d9dcdb739ffd60df0b5411a023fbd06c1c9",
+    "reports/release/rollback.json": "1e59fe964165a5e88c028da88e7d4728d9d6f648607ea712009b8c88bd04ec8a",
+    "reports/traces/rag.json": "da67cb93eb17584c5fa6079bc6c44928097453951418dc45530ac1efe043eb75",
+    "reports/traces/multiple-tools.json": "242e04fdfe1cf595ff68ffd1422fa4959dfcba6873957a8e5289b5387cea1e0c",
+    "reports/traces/write-retry.json": "2079a7834fb8baed7862ecbd495106d93997deb3a7f5376c066b45f42914cffd",
+    "reports/traces/cancellation.json": "58ad2a04335952da369f3f2f29999e6d23aaa3d153ed9c72edc993e64649cd77"
+  }
+}

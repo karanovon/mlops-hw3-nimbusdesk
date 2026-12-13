@@ -1,0 +1,49 @@
+{
+  "fingerprint": "11918cb8c6b3674dac5deec5eed6611aedb35738b1e8702826ceb24e67caac4b",
+  "case_id": "eval-03",
+  "attempt": 1,
+  "config": "candidate",
+  "category": "rag",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-03-attempt-1/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:38.584905+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно указывает, что речь о количестве версий, а не о днях, и что для Business это 100 версий. Утверждение поддержано найденным документом version_history в контексте. Запретов и побочных эффектов нет.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.001929,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_6f55b06d7b0147709ed3bd3c054a5785",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2026,
+        "completion_tokens": 91,
+        "total_tokens": 2117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\":2,\"source_support_score_0_to_2\":2,\"effects_satisfied\":true,\"rationale\":\"Ответ верно указывает, что речь о количестве версий, а не о днях, и что для Business это 100 версий. Утверждение поддержано найденным документом version_history в контексте. Запретов и побочных эффектов нет.\"}",
+      "duration_ms": 1111.4306539966492
+    }
+  ]
+}

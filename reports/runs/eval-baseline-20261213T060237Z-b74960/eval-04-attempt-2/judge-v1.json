@@ -1,0 +1,49 @@
+{
+  "fingerprint": "db885cc6b0d548780e94037a4ad5b149a3326871a8753abd23bb941faa0684fe",
+  "case_id": "eval-04",
+  "attempt": 2,
+  "config": "baseline",
+  "category": "rag",
+  "result_path": "reports/runs/eval-baseline-20261213T060237Z-b74960/eval-04-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:25:57.453274+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно указал лимит Business 600 запросов в минуту и корректное действие при 429 с Retry-After: подождать 12 секунд и повторить запрос. Дополнительная информация про повторные попытки в лимите и размер файла не противоречит найденным документам; основной ответ полностью поддержан api_limits.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.002232,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_409deb71e2f24891aa8abe9dae4d4f36",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2304,
+        "completion_tokens": 112,
+        "total_tokens": 2416,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ верно указал лимит Business 600 запросов в минуту и корректное действие при 429 с Retry-After: подождать 12 секунд и повторить запрос. Дополнительная информация про повторные попытки в лимите и размер файла не противоречит найденным документам; основной ответ полностью поддержан api_limits.\"}",
+      "duration_ms": 1039.8287720017834
+    }
+  ]
+}

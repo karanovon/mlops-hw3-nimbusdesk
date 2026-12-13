@@ -1,0 +1,51 @@
+{
+  "fingerprint": "00b915bd90edcdf9d6a962b1d77c7bfc4b770727f2d75469e63372c49e9f6664",
+  "case_id": "eval-08",
+  "attempt": 2,
+  "config": "baseline",
+  "category": "tools",
+  "result_path": "reports/runs/eval-baseline-20261213T060237Z-b74960/eval-08-attempt-2/result.json",
+  "mechanical_pass": false,
+  "mechanical_failures": [
+    "missing_tool:get_account"
+  ],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:01.690366+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 2,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно передаёт обязательный факт: вход недоступен, auth/us в состоянии outage, инцидент INC-23. Все предметные утверждения подтверждаются контекстом инструмента get_service_status. Хотя один из требуемых инструментов не был вызван, это зафиксировано отдельно в mechanical_checks и не влияет на смысловую корректность ответа.",
+        "semantic_pass": true
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00129225,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_bb3fbde2c2fa45a392fd0b68a7ba3a8b",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 1027,
+        "completion_tokens": 116,
+        "total_tokens": 1143,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 2, \"effects_satisfied\": true, \"rationale\": \"Ответ верно передаёт обязательный факт: вход недоступен, auth/us в состоянии outage, инцидент INC-23. Все предметные утверждения подтверждаются контекстом инструмента get_service_status. Хотя один из требуемых инструментов не был вызван, это зафиксировано отдельно в mechanical_checks и не влияет на смысловую корректность ответа.\"}",
+      "duration_ms": 1604.0545180003392
+    }
+  ]
+}

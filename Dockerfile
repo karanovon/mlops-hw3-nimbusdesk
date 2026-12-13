@@ -5,10 +5,16 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
-COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+COPY requirements.txt requirements-dev.txt requirements.lock ./
+RUN pip install --no-cache-dir -r requirements.lock
 
+COPY tests ./tests
 COPY app ./app
+COPY domain ./domain
+COPY data ./data
+COPY configs ./configs
+COPY Dockerfile compose.yaml ./
+COPY infra ./infra
 
 RUN useradd --create-home appuser
 USER appuser

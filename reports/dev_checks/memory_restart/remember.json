@@ -1,0 +1,17 @@
+{
+  "memory": {
+    "memory_id": "9ec1a038-220d-4daa-96c2-5745d20a52ee",
+    "key": "demo_instruction_style",
+    "value": "Предпочитаю инструкции для Linux",
+    "version": 1,
+    "deleted": false,
+    "created_at": "2026-12-12T20:35:48.560893+00:00",
+    "updated_at": "2026-12-12T20:35:48.560893+00:00"
+  },
+  "embedding_usage": {
+    "input_tokens": 16,
+    "model": "text-embedding-3-small",
+    "duration_ms": 2340.65971200107,
+    "request_id": "req_18d184286b6f435eb42d3153f218ed37"
+  }
+}

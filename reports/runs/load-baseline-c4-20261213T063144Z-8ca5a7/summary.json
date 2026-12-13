@@ -1,0 +1,19 @@
+{
+  "requests": 30,
+  "successes": 30,
+  "errors": 0,
+  "success_rate": 1.0,
+  "wall_seconds": 25.97445179799979,
+  "throughput_per_second": 1.1549810649828691,
+  "first_text_p50_ms": 2516.5665129970876,
+  "first_text_p95_ms": 3993.4239229987725,
+  "duration_p50_ms": 2862.7079099969706,
+  "duration_p95_ms": 4567.716186000325,
+  "percentile_method": "nearest_rank; missing TTFT excluded; all terminal durations included",
+  "p95_limitation": "30 requests provide an uncertain tail estimate; no population p95 guarantee",
+  "config": "baseline",
+  "concurrency": 4,
+  "generation_cost_usd": 0.06339246,
+  "warmup_cost_usd": 0.0073545400000000006,
+  "cost_complete": true
+}

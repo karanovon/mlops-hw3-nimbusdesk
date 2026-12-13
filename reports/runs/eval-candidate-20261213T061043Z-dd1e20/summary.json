@@ -1,0 +1,29 @@
+{
+  "config": "candidate",
+  "attempts": 72,
+  "mechanical_passes": 62,
+  "full_scenario_success": null,
+  "semantic_review_required": true,
+  "retrieval_hit_numerator": 22,
+  "retrieval_denominator": 22,
+  "request_metrics": {
+    "requests": 80,
+    "successes": 80,
+    "errors": 0,
+    "success_rate": 1.0,
+    "wall_seconds": 477.94096306499705,
+    "throughput_per_second": 0.16738469012358015,
+    "first_text_p50_ms": 2708.2672270043986,
+    "first_text_p95_ms": 3169.3227249998017,
+    "duration_p50_ms": 3175.5365160061046,
+    "duration_p95_ms": 3793.43715399591,
+    "percentile_method": "nearest_rank; missing TTFT excluded; all terminal durations included",
+    "p95_limitation": "30 requests provide an uncertain tail estimate; no population p95 guarantee"
+  },
+  "agent_known_cost_usd": 0.2142729,
+  "agent_cost_complete": true,
+  "standalone_memory_embedding_tokens": 136,
+  "standalone_memory_embedding_cost_usd": 2.7200000000000002e-06,
+  "judge_cost_usd": null,
+  "judge_used": false
+}

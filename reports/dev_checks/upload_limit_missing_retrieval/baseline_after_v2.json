@@ -1,0 +1,25 @@
+{
+  "config_version": "baseline-dev-v2",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "reasoning_effort": "none",
+  "max_completion_tokens": 800,
+  "llm_timeout_seconds": 25,
+  "request_timeout_seconds": 60,
+  "max_llm_calls": 5,
+  "max_tool_calls": 8,
+  "max_repeated_tool_calls": 2,
+  "max_total_output_tokens": 2400,
+  "max_input_tokens": 12000,
+  "max_input_bytes": 30000,
+  "max_concurrency": 4,
+  "pricing": {
+    "currency": "USD",
+    "checked_on": "2026-12-12",
+    "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+    "input_per_million": 0.75,
+    "cached_input_per_million": 0.075,
+    "output_per_million": 4.5
+  },
+  "prompt_version": "agent-v2",
+  "tool_timeout_seconds": 20
+}

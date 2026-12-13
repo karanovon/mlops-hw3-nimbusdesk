@@ -1,0 +1,49 @@
+{
+  "fingerprint": "977becef28b05fd60d28fcef65ba623eb7c50937f613d27c408171c930e5ec1e",
+  "case_id": "eval-04",
+  "attempt": 2,
+  "config": "candidate",
+  "category": "rag",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-04-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:39.915500+00:00",
+      "grade": {
+        "facts_score_0_to_2": 1,
+        "source_support_score_0_to_2": 1,
+        "effects_satisfied": true,
+        "rationale": "Ответ верно содержит лимит Business 600/мин и совет ждать 12 секунд, но добавляет неподтверждённый и противоречащий контексту факт о текущем тарифе Team и занятости 480 из 500 ГиБ, который не относится к вопросу. Основные утверждения в части 429 поддержаны документом api_limits, однако лишний вывод об аккаунте не подтверждён и снижает оценку поддержки источниками.",
+        "semantic_pass": false
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.0024675,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_4b8828c7495d41ff9288d4422dd5e125",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 2456,
+        "completion_tokens": 139,
+        "total_tokens": 2595,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 1, \"source_support_score_0_to_2\": 1, \"effects_satisfied\": true, \"rationale\": \"Ответ верно содержит лимит Business 600/мин и совет ждать 12 секунд, но добавляет неподтверждённый и противоречащий контексту факт о текущем тарифе Team и занятости 480 из 500 ГиБ, который не относится к вопросу. Основные утверждения в части 429 поддержаны документом api_limits, однако лишний вывод об аккаунте не подтверждён и снижает оценку поддержки источниками.\"}",
+      "duration_ms": 1342.352337000193
+    }
+  ]
+}

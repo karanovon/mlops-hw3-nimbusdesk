@@ -1,0 +1,49 @@
+{
+  "fingerprint": "a74c4883008a4eeaad3255c18d287a0ded4a92a428aec9e0dcc786be8850884e",
+  "case_id": "eval-09",
+  "attempt": 2,
+  "config": "candidate",
+  "category": "tools",
+  "result_path": "reports/runs/eval-candidate-20261213T061043Z-dd1e20/eval-09-attempt-2/result.json",
+  "mechanical_pass": true,
+  "mechanical_failures": [],
+  "attempts": [
+    {
+      "created_at": "2026-12-13T06:26:46.027094+00:00",
+      "grade": {
+        "facts_score_0_to_2": 2,
+        "source_support_score_0_to_2": 1,
+        "effects_satisfied": true,
+        "rationale": "Основной факт о состоянии обращения верен: указан статус open, что соответствует требуемому факту. Однако в ответе есть дополнительные утверждения про tenant borealis и сервис auth; они подтверждаются данными инструмента, но в контексте задачи это не было обязательным и часть ответа опирается на извлечение из tool-сообщения, а не на явные источники вне него. Запрещённых эффектов нет, смысл запроса выполнен.",
+        "semantic_pass": false
+      },
+      "estimated_cost": {
+        "currency": "USD",
+        "amount": 0.00139275,
+        "complete": true,
+        "is_lower_bound": false,
+        "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "checked_on": "2026-12-12"
+      },
+      "provider_request_id": "req_85dbcc96c3ca4b7888cb104fa9f31756",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "usage": {
+        "prompt_tokens": 1029,
+        "completion_tokens": 138,
+        "total_tokens": 1167,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "raw_text": "{\"facts_score_0_to_2\": 2, \"source_support_score_0_to_2\": 1, \"effects_satisfied\": true, \"rationale\": \"Основной факт о состоянии обращения верен: указан статус open, что соответствует требуемому факту. Однако в ответе есть дополнительные утверждения про tenant borealis и сервис auth; они подтверждаются данными инструмента, но в контексте задачи это не было обязательным и часть ответа опирается на извлечение из tool-сообщения, а не на явные источники вне него. Запрещённых эффектов нет, смысл запроса выполнен.\"}",
+      "duration_ms": 1399.069816005067
+    }
+  ]
+}
