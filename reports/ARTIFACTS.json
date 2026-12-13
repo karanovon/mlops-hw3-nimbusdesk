@@ -1,5 +1,5 @@
 {
-  "release": "hw3-v1",
+  "release": "hw3-v1.1",
   "selected_configuration": "baseline-v1",
   "evaluation_runs": [
     "eval-baseline-20261213T060237Z-b74960",
@@ -13,9 +13,9 @@
   "human_review_confirmed_on": "2026-12-13",
   "all_experiment_results_preserved": true,
   "files": {
-    "reports/REPORT.md": "45dc4b03883eaeb7a57caf1485afed6f6c2511ca96de01eb3af6b22f5e45a56e",
+    "reports/REPORT.md": "756c15e899bd9d6e91d69d6137106debe5ecf20e2427324efcdc8195631a3484",
     "reports/DEMO.md": "d3f612b019f1d01f9267fdfa4d3deab73a251837a05d66ab050f79508daef8f1",
-    "reports/human-review-b064252c00/human_review.json": "1c463da8e0490bb9718c46158295a67bcd3acad0126cb1086710dd3ef59bbaae",
+    "reports/human-review-b064252c00/human_review.json": "379035d2f5539bf23793954ce496b3d50d51537cd3eb42bdd9097a972b2bfc4d",
     "requirements.lock": "4684a0b41df0d522e4e36a66650325f1e880b4b8f147267b68c4275a3f823f8a",
     "reports/release/environment.json": "141c4d3f60fe2f8df587eabc609de2361e6a82312871dc230971971e6cfc7536",
     "reports/release/checks.json": "9459458b41990093f3f7f65150ef9d9dcdb739ffd60df0b5411a023fbd06c1c9",

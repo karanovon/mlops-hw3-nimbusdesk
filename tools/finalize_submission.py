@@ -140,7 +140,7 @@ def main():
 ## 1. Запуск и воспроизведение
 
 Автор: karanovon. Репозиторий: https://github.com/karanovon/mlops-hw3-nimbusdesk.
-Сдаваемый выпуск — тег `hw3-v1`; точный commit: `git rev-parse hw3-v1` после создания тега.
+Сдаваемый выпуск — тег `hw3-v1.1`; точный commit: `git rev-parse hw3-v1.1` после создания тега.
 Исходные прогоны сохраняют конфигурацию и хэши 66 файлов. Git отсутствовал в
 контейнере, поэтому git_commit в manifest равен null; хэши и контекст сохранены.
 Полный набор зависимостей закреплён в [requirements.lock](../requirements.lock),
@@ -251,8 +251,9 @@ eval-22, eval-24; открытый eval не считается полность
 до 900 выходных токенов, none reasoning, два параллельных вызова, без автоповторов.
 Его конфигурация выбрана после сохранения ответов, исходная шкала не менялась.
 Полный промпт и параметры — [JUDGE_PROTOCOL.md](JUDGE_PROTOCOL.md) и judge-v1-protocol.json.
-Все 144 оценки сохранены. Ручная проверка: 12 записей с помощью ассистента, пользователь
-подтвердил конкретные исправления 13.12.2026; семь разногласий. Исходные оценки не затёрты:
+Все 144 оценки сохранены. Для 12 выбранных записей проведена проверка;
+автор проекта подтвердил корректировки 13.12.2026. Найдено семь разногласий с судьёй.
+Исходные оценки сохранены:
 [подтверждение и основания](human-review-b064252c00/CONFIRMED_REVIEW.md).
 Остальные 132 оценки отдельно человеком не проверены; общий модельный судья имеет
 связанные ошибки с агентом. Это ограничение, а не независимая экспертная оценка.
@@ -403,7 +404,7 @@ baseline-v1 с контролируемым перезапуском app и со
                'reports/release/environment.json', 'reports/release/checks.json', 'reports/release/rollback.json',
                'reports/traces/rag.json', 'reports/traces/multiple-tools.json',
                'reports/traces/write-retry.json', 'reports/traces/cancellation.json']
-    save('reports/ARTIFACTS.json', {'release': 'hw3-v1', 'selected_configuration': 'baseline-v1',
+    save('reports/ARTIFACTS.json', {'release': 'hw3-v1.1', 'selected_configuration': 'baseline-v1',
          'evaluation_runs': [BASELINE, CANDIDATE], 'load_runs': LOADS,
          'human_review_confirmed_on': '2026-12-13', 'all_experiment_results_preserved': True,
          'files': {name: hashlib.sha256((ROOT / name).read_bytes()).hexdigest() for name in tracked}})

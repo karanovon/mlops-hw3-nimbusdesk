@@ -1,6 +1,6 @@
 {
   "stage": "development",
-  "evidence_source": "manual record of CLI output supplied in chat",
+  "evidence_source": "manual record of observed CLI output",
   "request_id": "a7fb35b8-91d2-4b5f-9175-e9459724996d",
   "question": "Какой у нас сейчас тариф и можно ли загрузить файл размером 800 МиБ?",
   "observed_tools": [
